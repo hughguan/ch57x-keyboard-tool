@@ -1,0 +1,31 @@
+# CH57x 6-key + 1 knob macro keyboard config
+model: ch57x-2
+orientation: normal
+rows: 2
+columns: 3
+knobs: 1
+
+layers:
+  - buttons:
+      - ["up", "ctrl-alt-rightbracket", "ctrl-shift-rightbracket"]
+      - ["down", "escape", "rcmd"]
+    knobs:
+      - ccw: "pageup"
+        press: "enter"
+        cw: "pagedown"
+
+  - buttons:
+      - ["up", "ctrl-alt-rightbracket", "ctrl-shift-rightbracket"]
+      - ["down", "escape", "rcmd"]
+    knobs:
+      - ccw: "pageup"
+        press: "enter"
+        cw: "pagedown"
+
+  - buttons:
+      - ["up", "ctrl-alt-rightbracket", "ctrl-shift-rightbracket"]
+      - ["down", "escape", "rcmd"]
+    knobs:
+      - ccw: "pageup"
+        press: "enter"
+        cw: "pagedown"

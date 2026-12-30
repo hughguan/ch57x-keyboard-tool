@@ -1,0 +1,27 @@
+model: ch57x-2
+orientation: normal
+rows: 1
+columns: 3
+knobs: 1
+
+layers:
+  - buttons:
+      - ["ctrl-alt-rightbracket", "ctrl-shift-rightbracket", "rcmd"]
+    knobs:
+      - ccw: "pageup"
+        press: "enter"
+        cw: "pagedown"
+
+  - buttons:
+      - ["ctrl-alt-rightbracket", "ctrl-shift-rightbracket", "rcmd"]
+    knobs:
+      - ccw: "pageup"
+        press: "enter"
+        cw: "pagedown"
+
+  - buttons:
+      - ["ctrl-alt-rightbracket", "ctrl-shift-rightbracket", "rcmd"]
+    knobs:
+      - ccw: "pageup"
+        press: "enter"
+        cw: "pagedown"
